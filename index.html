@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIDA GPT - Revolução da IA no Marketing</title>
+    <!-- Carrega o Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configuração do Tailwind para cor primária e fonte Inter -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-purple': '#4c1d95', // Um roxo profundo para o fundo principal
+                        'accent-red': '#dc2626',   // O vermelho brilhante do CTA
+                        'secondary-purple': '#6d28d9', // Um roxo um pouco mais claro para cards
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <!-- Ícones Lucide para os elementos visuais -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Estilização para o gradiente de fundo e rolagem suave */
+        body {
+            background-color: #2e1065;
+            background-image: linear-gradient(135deg, #4c1d95 0%, #2e1065 100%);
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        /* Estilo para a tarja de oferta limitada */
+        .limited-offer-badge {
+            clip-path: polygon(0% 0%, 100% 0%, 95% 50%, 100% 100%, 0% 100%, 5% 50%);
+            padding: 0.5rem 1.5rem;
+        }
+
+        /* Estilo para a caixa de preço com riscado */
+        .price-strike {
+            position: relative;
+            display: inline-block;
+        }
+
+        .price-strike::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: -5%;
+            right: -5%;
+            height: 2px;
+            background-color: white;
+            transform: rotate(-5deg);
+        }
+        
+        /* Adiciona transição suave para o ícone da seta do FAQ */
+        .arrow-icon {
+            transition: transform 0.3s ease;
+        }
+    </style>
+</head>
+<body class="text-white min-h-screen">
+
+    <!-- Seção 1: Hero e Temporizador -->
+    <header class="py-12 lg:py-20 text-center px-4">
+        <div class="max-w-5xl mx-auto">
+            <!-- Título AIDA GPT removido, mantendo apenas a tag <h1> vazia para alinhamento se necessário -->
+            <h1 class="text-4xl font-extrabold tracking-tighter sm:text-6xl text-white"></h1>
+            <p class="mt-2 text-xl font-semibold text-red-300 uppercase">REVOLUÇÃO DA IA NO MARKETING</p>
+            
+            <h2 class="mt-8 text-5xl sm:text-7xl font-black leading-tight bg-clip-text text-transparent bg-gradient-to-r from-white to-purple-300">
+                Destrave Suas Vendas e Conteúdo com o Poder da IA
+            </h2>
+            
+            <p class="mt-6 text-xl text-purple-200 max-w-2xl mx-auto">
+                O Pack Essencial de GPTs para Marketing e Vendas que está transformando negócios em todo o Brasil. <strong class="text-red-300">9 especialistas em IA trabalhando 24/7 para você!</strong>
+            </p>
+
+            <!-- Botão CTA Principal -->
+            <a href="#pack-completo" class="mt-10 inline-block bg-accent-red hover:bg-red-700 text-white text-xl sm:text-2xl font-bold py-4 px-8 rounded-xl shadow-2xl transition duration-300 transform hover:scale-[1.03] animate-pulse">
+                ASSISTIR VSL COMPLETA
+            </a>
+
+            <!-- Caixa do Temporizador -->
+            <div class="mt-12 bg-secondary-purple p-6 rounded-xl shadow-lg inline-block">
+                <p class="text-lg font-semibold mb-3 flex items-center justify-center text-red-300">
+                    <span class="mr-2" data-lucide="timer" style="width: 20px; height: 20px;"></span> OFERTA EXPIRA EM:
+                </p>
+                <div id="countdown" class="flex justify-center space-x-4 text-4xl font-extrabold">
+                    <div class="flex flex-col items-center">
+                        <span id="hours">00</span>
+                        <span class="text-sm font-medium">HORAS</span>
+                    </div>
+                    <div class="text-red-300">:</div>
+                    <div class="flex flex-col items-center">
+                        <span id="minutes">57</span>
+                        <span class="text-sm font-medium">MIN</span>
+                    </div>
+                    <div class="text-red-300">:</div>
+                    <div class="flex flex-col items-center">
+                        <span id="seconds">25</span>
+                        <span class="text-sm font-medium">SEG</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção 2: Problemas/Dores -->
+    <section class="py-16 px-4">
+        <div class="max-w-6xl mx-auto text-center">
+            <h3 class="text-3xl sm:text-4xl font-extrabold mb-12">
+                Você Está Perdendo Vendas Todos os Dias...
+            </h3>
+
+            <!-- Grid de Dores -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Problema 1: Bloqueio Criativo -->
+                <div class="bg-secondary-purple p-8 rounded-xl shadow-xl border-t-4 border-red-500">
+                    <span class="inline-block p-3 rounded-full bg-red-500 mb-4" data-lucide="ban" style="width: 32px; height: 32px;"></span>
+                    <h4 class="text-2xl font-bold mb-3">Bloqueio Criativo</h4>
+                    <p class="text-purple-200">
+                        Horas perdidas olhando para a tela em branco, sem saber como criar conteúdo que converte.
+                    </p>
+                </div>
+
+                <!-- Problema 2: Campanhas Fracas -->
+                <div class="bg-secondary-purple p-8 rounded-xl shadow-xl border-t-4 border-red-500">
+                    <span class="inline-block p-3 rounded-full bg-red-500 mb-4" data-lucide="megaphone" style="width: 32px; height: 32px;"></span>
+                    <h4 class="text-2xl font-bold mb-3">Campanhas Fracas</h4>
+                    <p class="text-purple-200">
+                        Investindo em anúncios que não geram resultados porque a mensagem não conecta.
+                    </p>
+                </div>
+
+                <!-- Problema 3: Não Conhece o Cliente -->
+                <div class="bg-secondary-purple p-8 rounded-xl shadow-xl border-t-4 border-red-500">
+                    <span class="inline-block p-3 rounded-full bg-red-500 mb-4" data-lucide="user-x" style="width: 32px; height: 32px;"></span>
+                    <h4 class="text-2xl font-bold mb-3">Não Conhece o Cliente</h4>
+                    <p class="text-purple-200">
+                        Atirando no escuro sem entender as verdadeiras dores e desejos do seu público.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Aviso de Dificuldade -->
+            <p class="mt-12 text-lg italic text-purple-300 max-w-3xl mx-auto">
+                A verdade é dura: Enquanto você luta com essas dificuldades, seus concorrentes estão dominando o mercado com estratégias de IA que você nem imagina que existem. Cada dia que passa é dinheiro deixado na mesa.
+            </p>
+        </div>
+    </section>
+
+    <!-- Seção 3: Solução e GPTs -->
+    <section class="py-16 px-4 bg-purple-900/50">
+        <div class="max-w-6xl mx-auto">
+            <h3 class="text-3xl sm:text-4xl font-extrabold text-center mb-6">
+                A Solução Que Vai Transformar Seu Negócio
+            </h3>
+            <p class="text-xl text-purple-200 text-center max-w-4xl mx-auto mb-12">
+                Imagine ter um time de 9 especialistas em marketing trabalhando para você 24 horas por dia, 7 dias por semana, por uma fração do custo de contratar um único profissional.
+            </p>
+
+            <!-- Grid dos 9 GPTs -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                <!-- GPT 1: AIDA GPT -->
+                <div class="bg-secondary-purple p-6 rounded-xl shadow-2xl flex flex-col sm:flex-row items-start space-x-4">
+                    <div class="p-3 bg-red-500 rounded-lg shrink-0">
+                        <span data-lucide="zap" style="width: 24px; height: 24px;"></span>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold">AIDA</h4>
+                        <p class="text-purple-200 mt-1">Cria anúncios irresistíveis usando a fórmula AIDA que captura atenção e gera desejo instantâneo.</p>
+                        <ul class="text-red-300 list-disc list-inside mt-2 text-sm font-medium">
+                            <li>Copy que converte</li>
+                            <li>CTAs irresistíveis</li>
+                            <li>Headlines que param o scroll</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- GPT 2: StoryBrand GPT -->
+                <div class="bg-secondary-purple p-6 rounded-xl shadow-2xl flex flex-col sm:flex-row items-start space-x-4">
+                    <div class="p-3 bg-red-500 rounded-lg shrink-0">
+                        <span data-lucide="book-open" style="width: 24px; height: 24px;"></span>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold">StoryBrand</h4>
+                        <p class="text-purple-200 mt-1">Transforma sua mensagem em narrativas envolventes que conectam emocionalmente com seu público.</p>
+                        <ul class="text-red-300 list-disc list-inside mt-2 text-sm font-medium">
+                            <li>Narrativas persuasivas</li>
+                            <li>Posicionamento claro</li>
+                            <li>Conexão emocional</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- GPT 3: Hooks Psicológicos GPT -->
+                <div class="bg-secondary-purple p-6 rounded-xl shadow-2xl flex flex-col sm:flex-row items-start space-x-4">
+                    <div class="p-3 bg-red-500 rounded-lg shrink-0">
+                        <span data-lucide="brain" style="width: 24px; height: 24px;"></span>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold">Hooks Psicológicos</h4>
+                        <p class="text-purple-200 mt-1">Especialista em psicologia aplicada que cria ganchos que prendem atenção instantaneamente.</p>
+                        <ul class="text-red-300 list-disc list-inside mt-2 text-sm font-medium">
+                            <li>Ganchos irresistíveis</li>
+                            <li>Curiosidade instantânea</li>
+                            <li>Parar o scroll</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- GPT 4: Copy Eugene Schwartz GPT -->
+                <div class="bg-secondary-purple p-6 rounded-xl shadow-2xl flex flex-col sm:flex-row items-start space-x-4">
+                    <div class="p-3 bg-red-500 rounded-lg shrink-0">
+                        <span data-lucide="graduation-cap" style="width: 24px; height: 24px;"></span>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold">Copy Eugene Schwartz</h4>
+                        <p class="text-purple-200 mt-1">Mestre em persuasão baseado nos 5 Níveis de Consciência para copy que realmente vende.</p>
+                        <ul class="text-red-300 list-disc list-inside mt-2 text-sm font-medium">
+                            <li>Copy científica</li>
+                            <li>Persuasão avançada</li>
+                            <li>Vendas garantidas</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- GPT 5: P.A.S. GPT -->
+                <div class="bg-secondary-purple p-6 rounded-xl shadow-2xl flex flex-col sm:flex-row items-start space-x-4">
+                    <div class="p-3 bg-red-500 rounded-lg shrink-0">
+                        <span data-lucide="alert-triangle" style="width: 24px; height: 24px;"></span>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold">P.A.S.</h4>
+                        <p class="text-purple-200 mt-1">Estrutura mensagens com a poderosa fórmula Problema-Agitação-Solução para copy que converte.</p>
+                        <ul class="text-red-300 list-disc list-inside mt-2 text-sm font-medium">
+                            <li>Identificação de problemas</li>
+                            <li>Agitação emocional</li>
+                            <li>Soluções persuasivas</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- GPT 6: Criador de Pesquisas GPT -->
+                <div class="bg-secondary-purple p-6 rounded-xl shadow-2xl flex flex-col sm:flex-row items-start space-x-4">
+                    <div class="p-3 bg-red-500 rounded-lg shrink-0">
+                        <span data-lucide="search" style="width: 24px; height: 24px;"></span>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold">Criador de Pesquisas</h4>
+                        <p class="text-purple-200 mt-1">Desvenda dores e desejos ocultos do seu público com pesquisas estratégicas profissionais.</p>
+                        <ul class="text-red-300 list-disc list-inside mt-2 text-sm font-medium">
+                            <li>Insights profundos</li>
+                            <li>Pesquisas estratégicas</li>
+                            <li>Conhecer o cliente</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- GPT 7: Análise Competitiva GPT -->
+                <div class="bg-secondary-purple p-6 rounded-xl shadow-2xl flex flex-col sm:flex-row items-start space-x-4">
+                    <div class="p-3 bg-red-500 rounded-lg shrink-0">
+                        <span data-lucide="bar-chart-2" style="width: 24px; height: 24px;"></span>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold">Análise Competitiva</h4>
+                        <p class="text-purple-200 mt-1">Visão clara do mercado revelando oportunidades e diferenciais competitivos únicos.</p>
+                        <ul class="text-red-300 list-disc list-inside mt-2 text-sm font-medium">
+                            <li>Análise de mercado</li>
+                            <li>Oportunidades</li>
+                            <li>Vantagem competitiva</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- GPT 8: Análise de Insights Ocultos GPT -->
+                <div class="bg-secondary-purple p-6 rounded-xl shadow-2xl flex flex-col sm:flex-row items-start space-x-4">
+                    <div class="p-3 bg-red-500 rounded-lg shrink-0">
+                        <span data-lucide="eye" style="width: 24px; height: 24px;"></span>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold">Análise de Insights Ocultos</h4>
+                        <p class="text-purple-200 mt-1">Identifica padrões e tendências não óbvias nos dados de mercado que seus concorrentes não veem.</p>
+                        <ul class="text-red-300 list-disc list-inside mt-2 text-sm font-medium">
+                            <li>Tendências ocultas</li>
+                            <li>Oportunidades invisíveis</li>
+                            <li>Vantagem estratégica</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- GPT 9: Estrategista de Conteúdo GPT -->
+                <div class="bg-secondary-purple p-6 rounded-xl shadow-2xl flex flex-col sm:flex-row items-start space-x-4">
+                    <div class="p-3 bg-red-500 rounded-lg shrink-0">
+                        <span data-lucide="instagram" style="width: 24px; height: 24px;"></span>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold">Estrategista de Conteúdo</h4>
+                        <p class="text-purple-200 mt-1">Planeja posts, reels e stories para Instagram que engajam, convertem e fazem crescer.</p>
+                        <ul class="text-red-300 list-disc list-inside mt-2 text-sm font-medium">
+                            <li>Conteúdo viral</li>
+                            <li>Engajamento alto</li>
+                            <li>Crescimento orgânico</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 4: Resultados Comprovados -->
+    <section class="py-16 px-4">
+        <div class="max-w-6xl mx-auto">
+            <h3 class="text-3xl sm:text-4xl font-extrabold text-center mb-12">
+                Resultados Comprovados de Quem Já Usa
+            </h3>
+
+            <!-- Grid de Depoimentos -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                <!-- Depoimento 1 -->
+                <div class="bg-secondary-purple p-6 rounded-xl shadow-xl border-l-4 border-red-500 italic">
+                    <p class="text-purple-100">"Meu faturamento triplicou em 3 meses usando estes GPTs. A qualidade do conteúdo é impressionante!"</p>
+                    <p class="mt-4 font-bold text-red-300">Maria Silva</p>
+                    <p class="text-sm text-purple-300">Empreendedora Digital</p>
+                </div>
+                <!-- Depoimento 2 -->
+                <div class="bg-secondary-purple p-6 rounded-xl shadow-xl border-l-4 border-red-500 italic">
+                    <p class="text-purple-100">"Economizo 15 horas por semana na criação de campanhas. Meus clientes estão vendo resultados incríveis."</p>
+                    <p class="mt-4 font-bold text-red-300">Carlos Santos</p>
+                    <p class="text-sm text-purple-300">Agência de Marketing</p>
+                </div>
+                <!-- Depoimento 3 -->
+                <div class="bg-secondary-purple p-6 rounded-xl shadow-xl border-l-4 border-red-500 italic">
+                    <p class="text-purple-100">"Consegui aumentar meus preços em 200% com a qualidade que estes GPTs me proporcionam."</p>
+                    <p class="mt-4 font-bold text-red-300">Ana Costa</p>
+                    <p class="text-sm text-purple-300">Copywriter Freelancer</p>
+                </div>
+            </div>
+
+            <!-- Grid de Estatísticas -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+                <div class="bg-secondary-purple/70 p-4 rounded-xl">
+                    <p class="text-3xl font-extrabold text-red-400">500+</p>
+                    <p class="text-sm text-purple-200">Empreendedores</p>
+                </div>
+                <div class="bg-secondary-purple/70 p-4 rounded-xl">
+                    <p class="text-3xl font-extrabold text-red-400">300%</p>
+                    <p class="text-sm text-purple-200">Aumento Médio</p>
+                </div>
+                <div class="bg-secondary-purple/70 p-4 rounded-xl">
+                    <p class="text-3xl font-extrabold text-red-400">15h</p>
+                    <p class="text-sm text-purple-200">Economizadas/Semana</p>
+                </div>
+                <div class="bg-secondary-purple/70 p-4 rounded-xl">
+                    <p class="text-3xl font-extrabold text-red-400">98%</p>
+                    <p class="text-sm text-purple-200">Satisfação</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 5: Preço e CTA Final -->
+    <section id="pack-completo" class="py-16 px-4 bg-purple-900/50">
+        <div class="max-w-xl mx-auto text-center p-8 rounded-2xl shadow-2xl border-4 border-red-600/50">
+            <!-- Tarja de Oferta -->
+            <div class="inline-block limited-offer-badge bg-red-600 text-white font-bold text-sm mb-6 shadow-lg">
+                <span data-lucide="flame" style="width: 14px; height: 14px; display: inline-block; margin-right: 4px;"></span> OFERTA EXPIRA EM:
+            </div>
+
+            <h3 class="text-4xl sm:text-5xl font-extrabold mb-4">
+                Garanta Seu Pack Completo
+            </h3>
+            
+            <p class="text-lg text-purple-200 mb-6">
+                Normalmente, contratar um time de especialistas como esses custaria R$ 15.000/mês
+            </p>
+
+            <div class="flex flex-col items-center space-y-2 mb-8">
+                <p class="text-3xl font-bold text-purple-300 price-strike">
+                    De R$ 397
+                </p>
+                <p class="text-6xl font-black text-white leading-none">
+                    Por apenas R$ 17
+                </p>
+            </div>
+            
+            <p class="text-lg text-red-300 mb-6">Pagamento único • Acesso vitalício</p>
+
+            <!-- Botão CTA Final -->
+            <a href="#" class="inline-block w-full bg-accent-red hover:bg-red-700 text-white text-2xl font-black py-4 rounded-xl shadow-2xl transition duration-300 transform hover:scale-[1.01] mb-4">
+                <span data-lucide="check-square" style="width: 24px; height: 24px; display: inline-block; margin-right: 8px;"></span> QUERO MEU PACK AGORA - R$ 17
+            </a>
+
+            <!-- Garantias -->
+            <div class="text-sm text-purple-200 space-y-1">
+                <p class="flex items-center justify-center">
+                    <span class="mr-2 text-red-400" data-lucide="shield-check" style="width: 16px; height: 16px;"></span> Garantia incondicional de 7 dias
+                </p>
+                <p class="flex items-center justify-center">
+                    <span class="mr-2 text-red-400" data-lucide="lock" style="width: 16px; height: 16px;"></span> Pagamento 100% seguro
+                </p>
+                <p class="flex items-center justify-center">
+                    <span class="mr-2 text-red-400" data-lucide="send" style="width: 16px; height: 16px;"></span> Acesso imediato após confirmação
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 6: Perguntas Frequentes (FAQ) -->
+    <section class="py-16 px-4">
+        <div class="max-w-4xl mx-auto">
+            <h3 class="text-3xl sm:text-4xl font-extrabold text-center mb-10">
+                Perguntas Frequentes
+            </h3>
+
+            <!-- Acordeão FAQ -->
+            <div id="faq-accordion" class="space-y-4">
+                <!-- Pergunta 1 -->
+                <div class="bg-secondary-purple/70 rounded-xl overflow-hidden shadow-lg">
+                    <button class="faq-toggle w-full flex justify-between items-center p-5 text-lg font-semibold text-left">
+                        Como funciona o acesso aos GPTs?
+                        <span class="arrow-icon" data-lucide="chevron-down" style="width: 20px; height: 20px;"></span>
+                    </button>
+                    <div class="faq-content p-5 pt-0 text-purple-200 hidden">
+                        <p>Após a compra, você receberá imediatamente os links de acesso para todos os 9 GPTs personalizados. Basta clicar e começar a usar no ChatGPT.</p>
+                    </div>
+                </div>
+
+                <!-- Pergunta 2 -->
+                <div class="bg-secondary-purple/70 rounded-xl overflow-hidden shadow-lg">
+                    <button class="faq-toggle w-full flex justify-between items-center p-5 text-lg font-semibold text-left">
+                        Preciso ter conhecimento técnico?
+                        <span class="arrow-icon" data-lucide="chevron-down" style="width: 20px; height: 20px;"></span>
+                    </button>
+                    <div class="faq-content p-5 pt-0 text-purple-200 hidden">
+                        <p>Não! Os GPTs são super fáceis de usar. Basta fazer perguntas em português normal e eles farão todo o trabalho pesado para você.</p>
+                    </div>
+                </div>
+
+                <!-- Pergunta 3 -->
+                <div class="bg-secondary-purple/70 rounded-xl overflow-hidden shadow-lg">
+                    <button class="faq-toggle w-full flex justify-between items-center p-5 text-lg font-semibold text-left">
+                        A garantia é real?
+                        <span class="arrow-icon" data-lucide="chevron-down" style="width: 20px; height: 20px;"></span>
+                    </button>
+                    <div class="faq-content p-5 pt-0 text-purple-200 hidden">
+                        <p>Sim! Você tem 7 dias para testar tudo. Se não ficar 100% satisfeito, devolvemos seu dinheiro sem perguntas.</p>
+                    </div>
+                </div>
+
+                <!-- Pergunta 4 -->
+                <div class="bg-secondary-purple/70 rounded-xl overflow-hidden shadow-lg">
+                    <button class="faq-toggle w-full flex justify-between items-center p-5 text-lg font-semibold text-left">
+                        Funciona para qualquer nicho?
+                        <span class="arrow-icon" data-lucide="chevron-down" style="width: 20px; height: 20px;"></span>
+                    </button>
+                    <div class="faq-content p-5 pt-0 text-purple-200 hidden">
+                        <p>Absolutamente! Os GPTs são versáteis e funcionam para qualquer área: e-commerce, consultoria, infoprodutos, serviços locais, etc.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Seção 7: CTA Final e Aviso -->
+    <section class="py-16 px-4 bg-red-600/10 border-t-2 border-red-600">
+        <div class="max-w-4xl mx-auto text-center">
+            <h3 class="text-3xl font-extrabold mb-4 text-white">
+                Não Deixe Essa Oportunidade Escapar
+            </h3>
+            <p class="text-xl text-red-300 mb-8">
+                A revolução da IA está acontecendo AGORA. Você pode ser parte dela ou ficar para trás. A escolha é sua.
+            </p>
+
+            <a href="#pack-completo" class="inline-block bg-accent-red hover:bg-red-700 text-white text-2xl font-black py-4 px-10 rounded-xl shadow-2xl transition duration-300 transform hover:scale-[1.05]">
+                GARANTIR MEU ACESSO AGORA - R$ 17
+            </a>
+            <p class="mt-4 text-red-300 font-semibold">Restam poucas vagas com este preço promocional</p>
+        </div>
+    </section>
+
+
+    <!-- Rodapé -->
+    <footer class="py-6 px-4 text-center bg-black/30 text-xs text-purple-300">
+        <p class="mb-1">© 2025 Pack Essencial de GPTs. Todos os direitos reservados.</p>
+        <p>Este produto não garante resultados. Os resultados podem variar de pessoa para pessoa.</p>
+    </footer>
+
+    <!-- JavaScript para o Temporizador e Acordeão -->
+    <script>
+        // Inicializa os ícones do Lucide
+        lucide.createIcons();
+
+        // 1. Lógica do Temporizador Regressivo
+        const countdown = () => {
+            // Define o tempo final (00 horas, 57 minutos e 25 segundos a partir de agora)
+            // Para simular a contagem do print (23:57:25), usaremos um valor fixo em milissegundos
+            const totalSeconds = (0 * 3600) + (57 * 60) + 25; // Alterado de 23 para 0
+            let remainingSeconds = totalSeconds;
+
+            const updateTimer = () => {
+                const h = Math.floor(remainingSeconds / 3600);
+                const m = Math.floor((remainingSeconds % 3600) / 60);
+                const s = remainingSeconds % 60;
+
+                document.getElementById('hours').textContent = String(h).padStart(2, '0');
+                document.getElementById('minutes').textContent = String(m).padStart(2, '0');
+                document.getElementById('seconds').textContent = String(s).padStart(2, '0');
+
+                if (remainingSeconds > 0) {
+                    remainingSeconds--;
+                } else {
+                    clearInterval(interval);
+                    // Opcional: Mostrar uma mensagem de oferta expirada
+                    document.getElementById('countdown').innerHTML = '<span class="text-red-400 text-3xl font-bold">OFERTA EXPIRADA</span>';
+                }
+            };
+
+            updateTimer(); // Chama imediatamente para evitar o "flicker"
+            const interval = setInterval(updateTimer, 1000);
+        };
+
+        // 2. Lógica do Acordeão (FAQ)
+        const setupFaqAccordion = () => {
+            const toggleButtons = document.querySelectorAll('.faq-toggle');
+            
+            toggleButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    const content = button.nextElementSibling;
+                    // Altera o seletor para pegar o SPAN (.arrow-icon) e não o SVG interno, que pode ser null se o Lucide ainda não tiver carregado.
+                    const arrowIcon = button.querySelector('.arrow-icon');
+                    
+                    // Fecha o conteúdo se estiver aberto
+                    if (content.classList.contains('active')) {
+                        content.classList.remove('active');
+                        content.classList.add('hidden');
+                        if (arrowIcon) { // Verificação para evitar erro se o elemento for null
+                            arrowIcon.style.transform = 'rotate(0deg)';
+                        }
+                        button.parentElement.classList.remove('bg-secondary-purple'); // Remove o destaque
+                    } else {
+                        // Fecha todos os outros (comportamento acordeão)
+                        document.querySelectorAll('.faq-content.active').forEach(openContent => {
+                            // Altera o seletor aqui também e armazena o ícone
+                            const prevArrowIcon = openContent.previousElementSibling.querySelector('.arrow-icon');
+                            openContent.classList.remove('active');
+                            openContent.classList.add('hidden');
+                            if (prevArrowIcon) { // Verificação para evitar erro se o elemento for null
+                                prevArrowIcon.style.transform = 'rotate(0deg)';
+                            }
+                            openContent.parentElement.classList.remove('bg-secondary-purple');
+                        });
+                        
+                        // Abre o conteúdo clicado
+                        content.classList.add('active');
+                        content.classList.remove('hidden');
+                        if (arrowIcon) { // Verificação para evitar erro se o elemento for null
+                            arrowIcon.style.transform = 'rotate(180deg)';
+                        }
+                        button.parentElement.classList.add('bg-secondary-purple'); // Adiciona destaque
+                    }
+                });
+            });
+        };
+
+        // Inicia as funções ao carregar a página
+        window.onload = () => {
+            countdown();
+            setupFaqAccordion();
+        };
+
+    </script>
+</body>
+</html>
